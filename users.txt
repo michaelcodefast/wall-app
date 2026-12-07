@@ -1,0 +1,2 @@
+# Invited users: one scrambled email (SHA-256 of the lower-case address) per line.
+586168c60162549caa3fbc54affd77624b4c1698e6f2e7addd35a23ad62aa0b9
